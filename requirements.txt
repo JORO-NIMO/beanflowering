@@ -1,0 +1,11 @@
+ultralytics
+torch
+torchvision
+timm
+albumentations
+opencv-python
+pandas
+numpy
+scikit-learn
+joblib
+tqdm
